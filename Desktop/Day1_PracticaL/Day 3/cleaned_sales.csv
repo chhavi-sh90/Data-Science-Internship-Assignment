@@ -1,0 +1,31 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Discount,Payment_Method,City,Order_Status
+1001,2026-01-02,C101,Laptop,Electronics,1.0,55000,10,UPI,Delhi,Delivered
+1002,2026-01-03,C102,Smartphone,Electronics,2.0,25000,5,Card,Noida,Delivered
+1003,2026-01-04,C103,Headphones,Accessories,3.0,2000,0,UPI,Ghaziabad,Pending
+1004,2026-01-05,C104,Keyboard,Accessories,2.0,1500,10,COD,Delhi,Delivered
+1005,2026-01-06,C105,Mouse,Accessories,5.0,700,5,UPI,Mumbai,Cancelled
+1006,2026-01-07,C106,Monitor,Electronics,1.0,12000,15,Card,Noida,Delivered
+1007,2026-01-08,C107,Tablet,Electronics,2.0,18000,10,Net Banking,Delhi,Delivered
+1008,2026-01-09,C108,Laptop,Electronics,2.0,55000,5,UPI,Pune,Pending
+1009,2026-01-10,C109,Smartwatch,Electronics,1.0,5000,0,Card,Mumbai,Delivered
+1010,2026-01-11,C110,Headphones,Accessories,2.0,2000,10,COD,Noida,Cancelled
+1011,2026-01-12,C111,Keyboard,Accessories,3.0,1500,5,UPI,Delhi,Delivered
+1012,2026-01-13,C112,Smartphone,Electronics,1.0,25000,0,Card,Ghaziabad,Delivered
+1013,2026-01-14,C113,Mouse,Accessories,4.0,700,10,UPI,Mumbai,Pending
+1014,2026-01-15,C114,Monitor,Electronics,2.0,12000,15,Net Banking,Pune,Delivered
+1015,2026-01-16,C115,Laptop,Electronics,1.0,55000,5,Card,Delhi,Delivered
+1016,2026-01-17,C116,Tablet,Electronics,2.0,18000,10,UPI,Noida,Cancelled
+1017,2026-01-18,C117,Headphones,Accessories,3.0,2000,0,COD,Ghaziabad,Delivered
+1018,2026-01-19,C118,Smartwatch,Electronics,1.0,5000,5,Card,Mumbai,Pending
+1019,2026-01-20,C119,Keyboard,Accessories,2.0,1500,10,UPI,Delhi,Delivered
+1020,2026-01-21,C120,Mouse,Accessories,5.0,700,0,COD,Pune,Delivered
+1021,2026-01-22,C121,Laptop,Electronics,1.0,55000,15,Card,Noida,Cancelled
+1022,2026-01-23,C122,Smartphone,Electronics,2.0,25000,5,UPI,Delhi,Delivered
+1023,2026-01-24,C123,Monitor,Electronics,1.0,12000,10,Net Banking,Mumbai,Delivered
+1024,2026-01-25,C124,Tablet,Electronics,2.0,18000,0,Card,Ghaziabad,Pending
+1025,2026-01-26,C125,Headphones,Accessories,3.0,2000,5,UPI,Pune,Delivered
+1026,2026-01-27,C126,Smartwatch,Electronics,1.0,5000,10,COD,Delhi,Delivered
+1027,2026-01-28,C127,Keyboard,Accessories,2.0,1500,5,Card,Noida,Cancelled
+1028,2026-01-29,C128,Mouse,Accessories,4.0,700,0,UPI,Delhi,Delivered
+1029,2026-01-30,C129,Laptop,Electronics,1.0,55000,10,Net Banking,Mumbai,Pending
+1030,2026-01-31,C130,Smartphone,Electronics,2.0,25000,5,Card,Delhi,Delivered
